@@ -17,11 +17,22 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "tarakshyamehrish\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://tarakshyamehrish.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
           "type": "host",
-          "value": "tarakshyamehrish.vercel.app"
+          "value": "tarakshyamehrish\\.vercel\\.app"
         }
       ],
       "destination": "https://tarakshyamehrish.com/:path*",
