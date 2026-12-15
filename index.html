@@ -93,10 +93,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 
 /* Home: who I am in two lines, then two tiles */
-:root { --intro: 96px; }
-.intro { height: var(--intro); display: grid; align-content: center; justify-items: center; gap: 6px; text-align: center; padding: 0 8px 4px; }
+:root { --intro: 122px; }
+.intro { min-height: var(--intro); display: grid; align-content: center; justify-items: center; gap: 6px; text-align: center; padding: 0 8px 4px; }
 .intro h1 { font-size: clamp(22px, 5.8vw, 34px); line-height: 1.15; max-width: 24ch; text-wrap: balance; }
-.intro p { font-family: var(--sans); font-size: 13px; line-height: 1.4; color: var(--soft); max-width: 46ch; text-wrap: balance; }
+.intro p { font-family: var(--sans); font-size: 12.5px; line-height: 1.4; color: var(--soft); max-width: 46ch; text-wrap: balance; }
 .intro p b { font-weight: 600; color: var(--ink); }
 .tiles { display: grid; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 14px; height: calc(100dvh - 72px - env(safe-area-inset-top, 0px) - var(--intro) - var(--bar) - 44px - var(--safe-b)); min-height: 360px; padding-bottom: 6px; }
 
@@ -149,8 +149,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (min-width: 760px) {
   .tiles { grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0, 1fr); width: 100%; max-width: 900px; margin: 0 auto;
     height: min(480px, calc(100dvh - 72px - var(--intro) - var(--bar) - 70px)); }
-  :root { --intro: 104px; }
-  .intro p { font-size: 14px; }
+  :root { --intro: 96px; }
+  .intro h1 { max-width: none; }
+  .intro p { font-size: 14px; max-width: none; }
   .home.on { display: grid; align-content: center; min-height: calc(100dvh - 72px - var(--bar) - 44px); }
   .mini, .sheet-back, .paper { top: 7%; height: 78%; }
 }
