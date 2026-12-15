@@ -93,13 +93,17 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 
 /* Home: who I am in two lines, then two tiles */
-:root { --intro: 138px; }
-.intro { min-height: var(--intro); display: grid; align-content: center; justify-items: center; gap: 6px; text-align: center; padding: 0 8px 4px; }
+.intro { display: grid; justify-items: center; gap: 5px; text-align: center; padding: 0 8px 12px; }
 .intro h1 { font-size: clamp(22px, 6vw, 32px); line-height: 1.15; max-width: 22ch; text-wrap: balance; }
-.intro p { font-family: var(--sans); font-size: 12.5px; line-height: 1.4; color: var(--soft); max-width: 46ch; text-wrap: balance; }
+.intro p { font-family: var(--sans); font-size: 12.5px; line-height: 1.45; color: var(--soft); margin-top: 3px; }
+.intro p span { display: block; }
+@media (min-width: 380px) { .intro p { font-size: 12px; } .intro p span { white-space: nowrap; } }
+@media (max-width: 379px) { .intro p { font-size: 11.5px; } .intro-sub { font-size: 10px; letter-spacing: .08em; } }
+@media (max-height: 700px) and (max-width: 699px) { .intro h1 { font-size: 20px; } .intro { gap: 3px; padding-bottom: 8px; } }
 .intro-sub { font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--teal-ink); }
 .intro p b { font-weight: 600; color: var(--ink); }
-.tiles { display: grid; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 14px; height: calc(100dvh - 72px - env(safe-area-inset-top, 0px) - var(--intro) - var(--bar) - 44px - var(--safe-b)); min-height: 360px; padding-bottom: 6px; }
+.home { grid-template-rows: auto minmax(250px, 1fr); height: calc(100dvh - 72px - env(safe-area-inset-top, 0px) - var(--bar) - 36px - var(--safe-b)); min-height: 0; padding-top: 0; }
+.tiles { display: grid; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 14px; min-height: 0; padding-bottom: 6px; }
 
 /* Thesis, drawn as its phone screen: a real slide from the CVS pitch */
 .th { container-type: inline-size; background: #F4F0E8; color: #1D1B17; }
@@ -149,11 +153,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .w9 { width: 92%; } .w8 { width: 82%; } .w7 { width: 72%; } .w6 { width: 62%; } .w5 { width: 52%; } .w4 { width: 44%; }
 @media (min-width: 760px) {
   .tiles { grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0, 1fr); width: 100%; max-width: 900px; margin: 0 auto;
-    height: min(480px, calc(100dvh - 72px - var(--intro) - var(--bar) - 70px)); }
-  :root { --intro: 118px; }
+    height: min(500px, calc(100dvh - 72px - 128px - var(--bar) - 64px)); }
   .intro h1 { max-width: none; }
-  .intro p { font-size: 14px; max-width: none; }
-  .home.on { display: grid; align-content: center; min-height: calc(100dvh - 72px - var(--bar) - 44px); }
+  .intro p { font-size: 14px; }
+  .home, .home.on { display: grid; grid-template-rows: auto auto; align-content: start; height: auto; min-height: 0; }
   .mini, .sheet-back, .paper { top: 7%; height: 78%; }
 }
 .apps .cards { max-width: 880px; margin: 0 auto; }
@@ -267,7 +270,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   <div class="intro">
     <h1>Product Development/<wbr>Management and GTM Strategy</h1>
     <span class="intro-sub">Concept to Deployment // 0–100 Scalability</span>
-    <p>Two Live Apps to try. Open to <b>Chief of Staff, Head of Strategy and Senior PM</b> roles · Bengaluru or remote</p>
+    <p><span>Two Live Apps to try.</span><span>Open to <b>Chief of Staff, Head of Strategy and Senior PM</b> roles</span><span>Bengaluru or remote</span></p>
   </div>
   <div class="tiles">
     <a class="tile tile-resume" href="#resume">
