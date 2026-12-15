@@ -35,7 +35,7 @@
           "value": "tarakshyamehrish\\.vercel\\.app"
         }
       ],
-      "destination": "https://tarakshyamehrish.com/:path*",
+      "destination": "https://tarakshyamehrish.com/",
       "permanent": true
     }
   ]
