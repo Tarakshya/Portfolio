@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Tarakshya Mehrish, strategy and product leader in Bengaluru. Two live AI products I built, Passage and Thesis, how I built them, and my resume.">
-<meta property="og:title" content="Tarakshya Mehrish · Strategy and product">
-<meta property="og:description" content="Two live AI products I built, Passage and Thesis, how I built them, and my resume.">
+<meta name="description" content="Tarakshya Mehrish: product development, product management and GTM strategy, from concept to deployment. Two live apps to try, Passage and Thesis, how I built them, and my resume.">
+<meta property="og:title" content="Tarakshya Mehrish · Product and GTM strategy">
+<meta property="og:description" content="Concept to deployment, 0–100 scalability. Two live apps to try, Passage and Thesis, how I built them, and my resume.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tarakshyamehrish.com/">
 <meta property="og:image" content="https://tarakshyamehrish.com/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Tarakshya Mehrish, strategy and product. Passage and Thesis, two live AI products.">
+<meta property="og:image:alt" content="Tarakshya Mehrish, product and GTM strategy. Passage and Thesis, two live apps to try.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://tarakshyamehrish.com/">
 <meta name="theme-color" content="#E8EEF4">
@@ -93,10 +93,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 
 /* Home: who I am in two lines, then two tiles */
-:root { --intro: 122px; }
+:root { --intro: 138px; }
 .intro { min-height: var(--intro); display: grid; align-content: center; justify-items: center; gap: 6px; text-align: center; padding: 0 8px 4px; }
-.intro h1 { font-size: clamp(22px, 5.8vw, 34px); line-height: 1.15; max-width: 24ch; text-wrap: balance; }
+.intro h1 { font-size: clamp(22px, 6vw, 32px); line-height: 1.15; max-width: 22ch; text-wrap: balance; }
 .intro p { font-family: var(--sans); font-size: 12.5px; line-height: 1.4; color: var(--soft); max-width: 46ch; text-wrap: balance; }
+.intro-sub { font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--teal-ink); }
 .intro p b { font-weight: 600; color: var(--ink); }
 .tiles { display: grid; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 14px; height: calc(100dvh - 72px - env(safe-area-inset-top, 0px) - var(--intro) - var(--bar) - 44px - var(--safe-b)); min-height: 360px; padding-bottom: 6px; }
 
@@ -149,7 +150,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (min-width: 760px) {
   .tiles { grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0, 1fr); width: 100%; max-width: 900px; margin: 0 auto;
     height: min(480px, calc(100dvh - 72px - var(--intro) - var(--bar) - 70px)); }
-  :root { --intro: 96px; }
+  :root { --intro: 118px; }
   .intro h1 { max-width: none; }
   .intro p { font-size: 14px; max-width: none; }
   .home.on { display: grid; align-content: center; min-height: calc(100dvh - 72px - var(--bar) - 44px); }
@@ -214,7 +215,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .role-head b small { display: block; font-weight: 400; font-size: 16.5px; color: var(--soft); }
 .when { font-family: var(--sans); font-size: 12px; color: var(--faint); white-space: nowrap; }
 .tools { font-family: var(--sans); font-size: 13.5px; color: var(--soft); line-height: 1.6; }
-.resume h2.lead { font-size: clamp(34px, 8vw, 52px); line-height: 1.05; max-width: 16ch; }
+.resume h2.lead { font-size: clamp(32px, 7vw, 46px); line-height: 1.08; max-width: 20ch; }
 @media (max-width: 560px) { .comp { grid-template-columns: minmax(0, 1fr); } }
 /* Keep the floating back-to-top button clear of the end-of-page buttons on phones */
 @media (max-width: 1000px) { .sheet .next { padding-right: 74px; } }
@@ -264,8 +265,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 <main>
 <section class="screen home" id="home" aria-label="Home">
   <div class="intro">
-    <h1>Strategy and product leader. I build AI products end to end.</h1>
-    <p>Two are live below. Open to <b>Chief of Staff, Head of Strategy and Senior PM</b> roles · Bengaluru or remote</p>
+    <h1>Product Development/<wbr>Management and GTM Strategy</h1>
+    <span class="intro-sub">Concept to Deployment // 0–100 Scalability</span>
+    <p>Two Live Apps to try. Open to <b>Chief of Staff, Head of Strategy and Senior PM</b> roles · Bengaluru or remote</p>
   </div>
   <div class="tiles">
     <a class="tile tile-resume" href="#resume">
@@ -290,7 +292,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
       <div class="app-body">
         <div class="app-head"><h2>Passage</h2><span class="live">Live</span></div>
         <p>A travel app for small groups: reads your bookings, tells you when to leave, settles who owes whom.</p>
-        <span class="stats">No sign-up · the AI proposes, the traveler confirms · live in 12 days</span>
+        <span class="stats">No sign-up · Passage proposes, the traveler confirms · live in 12 days</span>
         <div class="app-actions"><a class="btn solid" href="https://passage-cyan.vercel.app" target="_blank" rel="noopener">Open app ↗</a><a class="btn soft" href="#passage">How I built it</a></div>
       </div>
     </article>
@@ -327,7 +329,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
       <span class="label">In 30 seconds</span>
       <dl>
         <div><dt>The problem</dt><dd>A group trip lives in thirty emails, a spreadsheet and a chat, and every app fixes one piece and asks everyone to sign up.</dd></div>
-        <div><dt>What I decided</dt><dd>No sign-up, the AI proposes and the traveler confirms, and a booking link only where a real listing exists.</dd></div>
+        <div><dt>What I decided</dt><dd>No sign-up, Passage proposes and the traveler confirms, and a booking link only where a real listing exists.</dd></div>
         <div><dt>What it shows</dt><dd>I scope hard, write the trade-offs down and ship: from idea to a live app in 12 days, every release reviewed on my own phone.</dd></div>
       </dl>
     </div>
@@ -360,10 +362,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
       <span class="label">Decisions that shaped it</span>
       <ol class="decisions">
         <li><div><b>No sign-up. A trip is a private link.</b><p class="why"><i>Why</i>A group adopts a travel app in its first minute or not at all. Asking five people to create accounts loses most of them. The trade-off: whoever has the link has the trip, and a new phone means opening it from the link again. Sign-in is first on the roadmap.</p></div></li>
-        <li><div><b>The AI proposes; the traveler confirms.</b><p class="why"><i>Why</i>One wrong date in a travel app costs a missed train and all future trust. Nothing read from a screenshot is saved silently, fields the model was unsure of are flagged, and uploading the same booking twice is caught.</p></div></li>
-        <li><div><b>Show a booking link only when it’s real.</b><p class="why"><i>Why</i>Klook is the one booking partner, and its links appear only where the research found an actual listing. The model is never allowed to construct a link or a price. Credibility is worth more than an affiliate click.</p></div></li>
+        <li><div><b>Passage proposes; the traveler confirms.</b><p class="why"><i>Why</i>One wrong date in a travel app costs a missed train and all future trust. Nothing read from a screenshot is saved silently, fields Passage was unsure of are flagged, and uploading the same booking twice is caught.</p></div></li>
+        <li><div><b>Show a booking link only when it’s real.</b><p class="why"><i>Why</i>Klook is the one booking partner, and its links appear only where the research found an actual listing. Passage is never allowed to make up a link or a price. Credibility is worth more than an affiliate click.</p></div></li>
         <li><div><b>The demo is always mid-trip.</b><p class="why"><i>Why</i>The live features only make sense during a trip. The sample trip rebuilds itself around today, so anyone opening the link sees Day 2 in Amsterdam, with a booking about an hour away that suits the time of day.</p></div></li>
-        <li><div><b>Slow AI work must survive real life.</b><p class="why"><i>Why</i>City research takes about a minute, and people lock their phones. The server saves the results the moment they’re ready, so they’re waiting when the app is reopened.</p></div></li>
+        <li><div><b>Slow research must survive real life.</b><p class="why"><i>Why</i>City research takes about a minute, and people lock their phones. The server saves the results the moment they’re ready, so they’re waiting when the app is reopened.</p></div></li>
       </ol>
     </section>
 
@@ -388,7 +390,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
     <section>
       <span class="label">Built with</span>
-      <p>Next.js and TypeScript, installable on a phone like an app. Claude reads the bookings and researches each city with live web search. Supabase stores and syncs shared trips in real time, and Vercel hosts it.</p>
+      <p>Next.js and TypeScript, installable on a phone like an app. Passage reads the bookings and researches each city with live web search. Supabase stores and syncs shared trips in real time, and Vercel hosts it.</p>
     </section>
 
     <section>
@@ -440,7 +442,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
       <span class="label">In 30 seconds</span>
       <dl>
         <div><dt>The problem</dt><dd>Pitches that win start from the buyer’s own numbers. That research takes days, so most pitches are written from a template in an hour.</dd></div>
-        <div><dt>What I decided</dt><dd>No number without a source, show the ideas it threw away, and spend on the stronger model only where a buyer judges the work.</dd></div>
+        <div><dt>What I decided</dt><dd>No number without a source, show the ideas it threw away, and spend the most care only where a buyer judges the work.</dd></div>
         <div><dt>What it shows</dt><dd>I can turn my own method, a hand-built pitch for CVS, into a product with trust and cost designed in: $1.55 a run, live in a day.</dd></div>
       </dl>
     </div>
@@ -462,9 +464,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
     <section>
       <span class="label">Decisions that shaped it</span>
       <ol class="decisions">
-        <li><div><b>No number without a source.</b><p class="why"><i>Why</i>One invented figure in front of a CFO ends the conversation. A fact is only kept if it cites a page the model actually opened, every slide number is traced back to a fact or a calculation, and anything that can’t be traced is flagged before the pitch is shown.</p></div></li>
+        <li><div><b>No number without a source.</b><p class="why"><i>Why</i>One invented figure in front of a CFO ends the conversation. A fact is only kept if it cites a page Thesis actually opened, every slide number is traced back to a fact or a calculation, and anything that can’t be traced is flagged before the pitch is shown.</p></div></li>
         <li><div><b>Show the working, including what was thrown away.</b><p class="why"><i>Why</i>The hypotheses it dropped, and why, are what a reviewer trusts. Every pitch carries a research trail of searches, sources, the six candidates and the calculations.</p></div></li>
-        <li><div><b>The cheaper model reads; the stronger one judges and writes.</b><p class="why"><i>Why</i>Most of the cost is reading search results, so that runs on Sonnet. Choosing the hypotheses and writing the slides, the two steps a buyer judges, run on Opus. A full run costs about a dollar and a half.</p></div></li>
+        <li><div><b>Read cheaply; judge and write carefully.</b><p class="why"><i>Why</i>Most of the cost is reading search results, so Thesis uses a faster, cheaper engine for it. Choosing the hypotheses and writing the slides, the two steps a buyer judges, get the strongest one. A full run costs about a dollar and a half.</p></div></li>
         <li><div><b>No database.</b><p class="why"><i>Why</i>The samples ship inside the app and my own runs stay on my device, so the app costs nothing to keep running and could be handed to someone else as is. The phone runs the eight steps one call at a time, which also keeps each step inside the server’s five-minute limit.</p></div></li>
         <li><div><b>Live runs behind a passcode; samples open to anyone.</b><p class="why"><i>Why</i>Each run costs real money. Visitors see finished pitches instantly; only I can start a new one, and a run stops itself at $4.</p></div></li>
       </ol>
@@ -475,7 +477,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
       <ul class="dash">
         <li><b>Researches the target.</b> Filings, latest results, recent news and the named executive who owns the problem, each fact kept with the page it came from.</li>
         <li><b>Tests its own ideas.</b> It proposes six hypotheses about where the buyer is losing people or money, looks for evidence for and against each, drops four with reasons, and keeps two that form a chain: a mechanism, then its price.</li>
-        <li><b>Does the arithmetic in code.</b> Every calculation is re-run by the app, not trusted to the model, and shown in the footnote.</li>
+        <li><b>Does the arithmetic in code.</b> Every calculation is re-run by the app, not taken on trust, and shown in the footnote.</li>
         <li><b>Writes in my format.</b> Six slides: the situation in four figures, two hypotheses with a way to test them, a named agent as the solution and a 90-day pilot as the ask. Tap any footnote to see its source. Download as PowerPoint.</li>
         <li><b>Takes your own material.</b> Add PDFs or screenshots of charts; their figures are cited as material you provided.</li>
       </ul>
@@ -486,12 +488,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
     <section>
       <span class="label">How I built it</span>
-      <p>Same studio as Passage: I set the scope and the voice rules from my own CVS pitch, Claude wrote the code, and every change went to my review link before it could go live. The first real run, on Uber, surfaced two failures that tests with simulated answers could not: the model’s choice of hypotheses was being rejected over formatting, and the API refused a slide template as too large. Both were fixed on the review link the same afternoon, with tests added for each.</p>
+      <p>Same studio as Passage: I set the scope and the voice rules from my own CVS pitch, Claude wrote the code, and every change went to my review link before it could go live. The first real run, on Uber, surfaced two failures that tests with simulated answers could not: Thesis’s choice of hypotheses was being rejected over formatting, and the API refused a slide template as too large. Both were fixed on the review link the same afternoon, with tests added for each.</p>
     </section>
 
     <section>
       <span class="label">Built with</span>
-      <p>Next.js and TypeScript on Vercel. Claude does the research with live web search and page fetching, reads uploaded PDFs and chart images, and checks its own draft; a small calculator in the app re-runs every formula. The PowerPoint is built in the browser.</p>
+      <p>Next.js and TypeScript on Vercel. Thesis does the research with live web search and page fetching, reads uploaded PDFs and chart images, and checks its own draft; a small calculator in the app re-runs every formula. The PowerPoint is built in the browser.</p>
     </section>
 
     <section>
@@ -519,7 +521,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
       <span class="label">Resume</span>
       
   <div style="display:grid;gap:12px">
-    <h2 class="lead">Strategy and product leader</h2>
+    <h2 class="lead">Product Development/<wbr>Management and GTM Strategy</h2>
     <p class="tagline">Strategy &amp; Transformation · Enterprise Product · Venture Building · Bengaluru</p>
     <div class="actions"><a class="btn solid" href="/Tarakshya-Mehrish-Resume.pdf" download>Download PDF</a><a class="btn line" href="mailto:tarakshya@gmail.com">Email me</a></div>
   </div>
